@@ -21,4 +21,4 @@ for num in numbers:
             print(num)
             prime_count += 1
 
-print("Total Prime Numbers =", prime_count)
+print("Total Prime Numbers =", prime_count) 
